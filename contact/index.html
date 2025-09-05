@@ -1,0 +1,174 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Kitarly | Get in Touch</title>
+    <meta name="description" content="Contact Kitarly for travel inquiries, support, or partnership opportunities. We're here to help plan your perfect European adventure.">
+    <link rel="stylesheet" href="/css/style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'kitarly-pink': '#E91E63',
+                        'kitarly-hot-pink': '#FF1493',
+                        'kitarly-orange': '#FF6B35',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="font-sans">
+    <header id="header-container"></header>
+    
+    <!-- Hero Section -->
+    <section class="bg-gradient-to-br from-kitarly-pink to-kitarly-orange py-16">
+        <div class="max-w-7xl mx-auto px-4 text-white text-center">
+            <h1 class="text-4xl md:text-5xl font-bold mb-4">Get in Touch</h1>
+            <p class="text-xl">We're here to help you plan your perfect European adventure</p>
+        </div>
+    </section>
+
+    <!-- Contact Information -->
+    <section class="py-12">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-12">
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-kitarly-pink rounded-full flex items-center justify-center mx-auto mb-4">
+                        <span class="text-2xl text-white">📧</span>
+                    </div>
+                    <h3 class="font-bold text-lg mb-2">Email Us</h3>
+                    <p class="text-gray-600">hello@kitarly.com</p>
+                    <p class="text-gray-600">support@kitarly.com</p>
+                </div>
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-kitarly-pink rounded-full flex items-center justify-center mx-auto mb-4">
+                        <span class="text-2xl text-white">📞</span>
+                    </div>
+                    <h3 class="font-bold text-lg mb-2">Call Us</h3>
+                    <p class="text-gray-600">+44 20 1234 5678</p>
+                    <p class="text-gray-600">Mon-Fri: 9AM-6PM CET</p>
+                </div>
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-kitarly-pink rounded-full flex items-center justify-center mx-auto mb-4">
+                        <span class="text-2xl text-white">💬</span>
+                    </div>
+                    <h3 class="font-bold text-lg mb-2">Live Chat</h3>
+                    <p class="text-gray-600">Available 24/7</p>
+                    <p class="text-gray-600">Quick responses guaranteed</p>
+                </div>
+            </div>
+
+            <!-- Contact Form -->
+            <div class="max-w-2xl mx-auto bg-white rounded-xl shadow-lg p-8">
+                <h2 class="text-2xl font-bold mb-6">Send Us a Message</h2>
+                <form>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">First Name *</label>
+                            <input type="text" required class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:border-kitarly-pink">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Last Name *</label>
+                            <input type="text" required class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:border-kitarly-pink">
+                        </div>
+                    </div>
+                    
+                    <div class="mt-6">
+                        <label class="block text-sm font-medium text-gray-700 mb-2">Email Address *</label>
+                        <input type="email" required class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:border-kitarly-pink">
+                    </div>
+                    
+                    <div class="mt-6">
+                        <label class="block text-sm font-medium text-gray-700 mb-2">Phone Number</label>
+                        <input type="tel" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:border-kitarly-pink">
+                    </div>
+                    
+                    <div class="mt-6">
+                        <label class="block text-sm font-medium text-gray-700 mb-2">Subject *</label>
+                        <select required class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:border-kitarly-pink">
+                            <option value="">Select a subject</option>
+                            <option>General Inquiry</option>
+                            <option>Booking Help</option>
+                            <option>Technical Support</option>
+                            <option>Partnership</option>
+                            <option>Feedback</option>
+                            <option>Other</option>
+                        </select>
+                    </div>
+                    
+                    <div class="mt-6">
+                        <label class="block text-sm font-medium text-gray-700 mb-2">Message *</label>
+                        <textarea required rows="5" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:border-kitarly-pink"></textarea>
+                    </div>
+                    
+                    <div class="mt-6">
+                        <label class="flex items-center gap-2">
+                            <input type="checkbox" required class="rounded border-gray-300">
+                            <span class="text-sm text-gray-600">I agree to the privacy policy and terms of service</span>
+                        </label>
+                    </div>
+                    
+                    <button type="submit" class="mt-6 w-full bg-kitarly-pink text-white py-3 rounded-lg font-semibold hover:bg-kitarly-hot-pink transition">
+                        Send Message
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Office Locations -->
+    <section class="py-12 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4">
+            <h2 class="text-2xl font-bold text-center mb-12">Our Offices</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-white rounded-lg p-6 shadow">
+                    <h3 class="font-bold text-lg mb-2">London HQ</h3>
+                    <p class="text-gray-600">123 Travel Street<br>London, EC1A 1AA<br>United Kingdom</p>
+                </div>
+                <div class="bg-white rounded-lg p-6 shadow">
+                    <h3 class="font-bold text-lg mb-2">Paris Office</h3>
+                    <p class="text-gray-600">456 Rue de Voyage<br>75001 Paris<br>France</p>
+                </div>
+                <div class="bg-white rounded-lg p-6 shadow">
+                    <h3 class="font-bold text-lg mb-2">Berlin Office</h3>
+                    <p class="text-gray-600">789 Reisestraße<br>10115 Berlin<br>Germany</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="py-12">
+        <div class="max-w-4xl mx-auto px-4">
+            <h2 class="text-2xl font-bold text-center mb-8">Frequently Asked Questions</h2>
+            <div class="space-y-4">
+                <details class="bg-white rounded-lg shadow p-4 cursor-pointer">
+                    <summary class="font-semibold">How do I book a trip?</summary>
+                    <p class="mt-2 text-gray-600">Simply browse our offers, select your preferred package, and follow the booking process. You'll receive confirmation via email.</p>
+                </details>
+                <details class="bg-white rounded-lg shadow p-4 cursor-pointer">
+                    <summary class="font-semibold">What's included in the packages?</summary>
+                    <p class="mt-2 text-gray-600">Most packages include flights and hotels. Some also include transfers, tours, and meals. Check each offer for specific details.</p>
+                </details>
+                <details class="bg-white rounded-lg shadow p-4 cursor-pointer">
+                    <summary class="font-semibold">Can I cancel my booking?</summary>
+                    <p class="mt-2 text-gray-600">Yes, cancellation policies vary by package. Please review the terms during booking or contact our support team.</p>
+                </details>
+                <details class="bg-white rounded-lg shadow p-4 cursor-pointer">
+                    <summary class="font-semibold">Do you offer travel insurance?</summary>
+                    <p class="mt-2 text-gray-600">Yes, we partner with leading insurance providers to offer comprehensive travel insurance options.</p>
+                </details>
+            </div>
+        </div>
+    </section>
+
+    <footer id="footer-container"></footer>
+    
+    <script src="/js/header.js"></script>
+    <script src="/js/footer.js"></script>
+</body>
+</html>

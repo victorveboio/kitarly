@@ -1,0 +1,293 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel Offers - Kitarly | European Destinations</title>
+    <meta name="description" content="Explore our curated collection of European travel offers. Find the perfect destination for your next adventure.">
+    <link rel="stylesheet" href="/css/style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'kitarly-pink': '#E91E63',
+                        'kitarly-hot-pink': '#FF1493',
+                        'kitarly-orange': '#FF6B35',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="font-sans">
+    <header id="header-container"></header>
+    
+    <!-- Hero Section -->
+    <section class="bg-gradient-to-br from-kitarly-pink to-kitarly-orange py-16">
+        <div class="max-w-7xl mx-auto px-4 text-white">
+            <h1 class="text-4xl md:text-5xl font-bold mb-4">All Travel Offers</h1>
+            <p class="text-xl">Discover your perfect European getaway</p>
+        </div>
+    </section>
+
+    <!-- Filter Section -->
+    <section class="py-8 bg-gray-100 sticky top-16 z-10">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="flex flex-wrap gap-4">
+                <select class="px-4 py-2 rounded-lg border border-gray-300 focus:border-kitarly-pink">
+                    <option>All Destinations</option>
+                    <option>Italy</option>
+                    <option>France</option>
+                    <option>Spain</option>
+                    <option>Greece</option>
+                    <option>Portugal</option>
+                </select>
+                <select class="px-4 py-2 rounded-lg border border-gray-300 focus:border-kitarly-pink">
+                    <option>Price Range</option>
+                    <option>Under €200</option>
+                    <option>€200 - €500</option>
+                    <option>€500 - €1000</option>
+                    <option>Over €1000</option>
+                </select>
+                <select class="px-4 py-2 rounded-lg border border-gray-300 focus:border-kitarly-pink">
+                    <option>Duration</option>
+                    <option>Weekend (2-3 days)</option>
+                    <option>Week (4-7 days)</option>
+                    <option>Extended (8+ days)</option>
+                </select>
+                <button class="px-6 py-2 bg-kitarly-pink text-white rounded-lg font-semibold hover:bg-kitarly-hot-pink">
+                    Apply Filters
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Offers Grid -->
+    <section class="py-12">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="flex justify-between items-center mb-8">
+                <p class="text-gray-600">Showing <span class="font-bold">24</span> offers</p>
+                <select class="px-4 py-2 rounded-lg border border-gray-300">
+                    <option>Sort by: Recommended</option>
+                    <option>Price: Low to High</option>
+                    <option>Price: High to Low</option>
+                    <option>Duration: Short to Long</option>
+                </select>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-6">
+                <!-- Offer Cards -->
+                <div class="bg-white rounded-xl overflow-hidden shadow-lg hover:shadow-xl transition">
+                    <div class="relative">
+                        <img src="https://images.unsplash.com/photo-1552832230-c0197dd311b5?w=400" class="w-full h-48 object-cover">
+                        <span class="absolute top-4 right-4 bg-kitarly-pink text-white px-3 py-1 rounded-full text-sm font-semibold">
+                            -25%
+                        </span>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="font-bold text-lg mb-1">Rome City Break</h3>
+                        <p class="text-gray-600 text-sm mb-2">3 nights • Flight + Hotel</p>
+                        <div class="flex items-center gap-1 mb-3">
+                            <span class="text-yellow-400">★★★★★</span>
+                            <span class="text-gray-500 text-xs">(342)</span>
+                        </div>
+                        <div class="flex items-center justify-between">
+                            <div>
+                                <span class="text-gray-500 line-through text-sm">€399</span>
+                                <span class="text-2xl font-bold text-kitarly-pink ml-2">€299</span>
+                            </div>
+                            <button class="bg-kitarly-pink text-white px-4 py-2 rounded-lg text-sm font-semibold hover:bg-kitarly-hot-pink">
+                                View
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-xl overflow-hidden shadow-lg hover:shadow-xl transition">
+                    <div class="relative">
+                        <img src="https://images.unsplash.com/photo-1499856871958-5b9627545d1a?w=400" class="w-full h-48 object-cover">
+                        <span class="absolute top-4 right-4 bg-kitarly-pink text-white px-3 py-1 rounded-full text-sm font-semibold">
+                            Hot Deal
+                        </span>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="font-bold text-lg mb-1">Paris Romance</h3>
+                        <p class="text-gray-600 text-sm mb-2">4 nights • Flight + Hotel</p>
+                        <div class="flex items-center gap-1 mb-3">
+                            <span class="text-yellow-400">★★★★★</span>
+                            <span class="text-gray-500 text-xs">(567)</span>
+                        </div>
+                        <div class="flex items-center justify-between">
+                            <div>
+                                <span class="text-2xl font-bold text-kitarly-pink">€459</span>
+                            </div>
+                            <button class="bg-kitarly-pink text-white px-4 py-2 rounded-lg text-sm font-semibold hover:bg-kitarly-hot-pink">
+                                View
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-xl overflow-hidden shadow-lg hover:shadow-xl transition">
+                    <div class="relative">
+                        <img src="https://images.unsplash.com/photo-1533105079780-92b9be482077?w=400" class="w-full h-48 object-cover">
+                        <span class="absolute top-4 right-4 bg-orange-500 text-white px-3 py-1 rounded-full text-sm font-semibold">
+                            Bestseller
+                        </span>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="font-bold text-lg mb-1">Santorini Dreams</h3>
+                        <p class="text-gray-600 text-sm mb-2">5 nights • Flight + Hotel</p>
+                        <div class="flex items-center gap-1 mb-3">
+                            <span class="text-yellow-400">★★★★★</span>
+                            <span class="text-gray-500 text-xs">(891)</span>
+                        </div>
+                        <div class="flex items-center justify-between">
+                            <div>
+                                <span class="text-2xl font-bold text-kitarly-pink">€689</span>
+                            </div>
+                            <button class="bg-kitarly-pink text-white px-4 py-2 rounded-lg text-sm font-semibold hover:bg-kitarly-hot-pink">
+                                View
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-xl overflow-hidden shadow-lg hover:shadow-xl transition">
+                    <div class="relative">
+                        <img src="https://images.unsplash.com/photo-1583422409516-2895a77efded?w=400" class="w-full h-48 object-cover">
+                        <span class="absolute top-4 right-4 bg-kitarly-pink text-white px-3 py-1 rounded-full text-sm font-semibold">
+                            -30%
+                        </span>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="font-bold text-lg mb-1">Barcelona Vibes</h3>
+                        <p class="text-gray-600 text-sm mb-2">4 nights • Flight + Hotel</p>
+                        <div class="flex items-center gap-1 mb-3">
+                            <span class="text-yellow-400">★★★★</span>
+                            <span class="text-gray-500 text-xs">(445)</span>
+                        </div>
+                        <div class="flex items-center justify-between">
+                            <div>
+                                <span class="text-gray-500 line-through text-sm">€499</span>
+                                <span class="text-2xl font-bold text-kitarly-pink ml-2">€349</span>
+                            </div>
+                            <button class="bg-kitarly-pink text-white px-4 py-2 rounded-lg text-sm font-semibold hover:bg-kitarly-hot-pink">
+                                View
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Add more cards as needed -->
+                <div class="bg-white rounded-xl overflow-hidden shadow-lg hover:shadow-xl transition">
+                    <div class="relative">
+                        <img src="https://images.unsplash.com/photo-1534351590666-13e3e96b5017?w=400" class="w-full h-48 object-cover">
+                    </div>
+                    <div class="p-4">
+                        <h3 class="font-bold text-lg mb-1">Amsterdam Adventure</h3>
+                        <p class="text-gray-600 text-sm mb-2">3 nights • Flight + Hotel</p>
+                        <div class="flex items-center gap-1 mb-3">
+                            <span class="text-yellow-400">★★★★</span>
+                            <span class="text-gray-500 text-xs">(234)</span>
+                        </div>
+                        <div class="flex items-center justify-between">
+                            <div>
+                                <span class="text-2xl font-bold text-kitarly-pink">€379</span>
+                            </div>
+                            <button class="bg-kitarly-pink text-white px-4 py-2 rounded-lg text-sm font-semibold hover:bg-kitarly-hot-pink">
+                                View
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-xl overflow-hidden shadow-lg hover:shadow-xl transition">
+                    <div class="relative">
+                        <img src="https://images.unsplash.com/photo-1565071559227-20ab25b7685e?w=400" class="w-full h-48 object-cover">
+                    </div>
+                    <div class="p-4">
+                        <h3 class="font-bold text-lg mb-1">Algarve Beach</h3>
+                        <p class="text-gray-600 text-sm mb-2">7 nights • Flight + Hotel</p>
+                        <div class="flex items-center gap-1 mb-3">
+                            <span class="text-yellow-400">★★★★★</span>
+                            <span class="text-gray-500 text-xs">(678)</span>
+                        </div>
+                        <div class="flex items-center justify-between">
+                            <div>
+                                <span class="text-2xl font-bold text-kitarly-pink">€549</span>
+                            </div>
+                            <button class="bg-kitarly-pink text-white px-4 py-2 rounded-lg text-sm font-semibold hover:bg-kitarly-hot-pink">
+                                View
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-xl overflow-hidden shadow-lg hover:shadow-xl transition">
+                    <div class="relative">
+                        <img src="https://images.unsplash.com/photo-1549918867-79a88213afc3?w=400" class="w-full h-48 object-cover">
+                    </div>
+                    <div class="p-4">
+                        <h3 class="font-bold text-lg mb-1">Prague Magic</h3>
+                        <p class="text-gray-600 text-sm mb-2">3 nights • Flight + Hotel</p>
+                        <div class="flex items-center gap-1 mb-3">
+                            <span class="text-yellow-400">★★★★</span>
+                            <span class="text-gray-500 text-xs">(156)</span>
+                        </div>
+                        <div class="flex items-center justify-between">
+                            <div>
+                                <span class="text-2xl font-bold text-kitarly-pink">€259</span>
+                            </div>
+                            <button class="bg-kitarly-pink text-white px-4 py-2 rounded-lg text-sm font-semibold hover:bg-kitarly-hot-pink">
+                                View
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-xl overflow-hidden shadow-lg hover:shadow-xl transition">
+                    <div class="relative">
+                        <img src="https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?w=400" class="w-full h-48 object-cover">
+                    </div>
+                    <div class="p-4">
+                        <h3 class="font-bold text-lg mb-1">London Calling</h3>
+                        <p class="text-gray-600 text-sm mb-2">4 nights • Flight + Hotel</p>
+                        <div class="flex items-center gap-1 mb-3">
+                            <span class="text-yellow-400">★★★★★</span>
+                            <span class="text-gray-500 text-xs">(923)</span>
+                        </div>
+                        <div class="flex items-center justify-between">
+                            <div>
+                                <span class="text-2xl font-bold text-kitarly-pink">€489</span>
+                            </div>
+                            <button class="bg-kitarly-pink text-white px-4 py-2 rounded-lg text-sm font-semibold hover:bg-kitarly-hot-pink">
+                                View
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Pagination -->
+            <div class="flex justify-center items-center gap-2 mt-12">
+                <button class="px-3 py-2 rounded-lg hover:bg-gray-100">←</button>
+                <button class="px-3 py-2 rounded-lg bg-kitarly-pink text-white">1</button>
+                <button class="px-3 py-2 rounded-lg hover:bg-gray-100">2</button>
+                <button class="px-3 py-2 rounded-lg hover:bg-gray-100">3</button>
+                <span class="px-2">...</span>
+                <button class="px-3 py-2 rounded-lg hover:bg-gray-100">12</button>
+                <button class="px-3 py-2 rounded-lg hover:bg-gray-100">→</button>
+            </div>
+        </div>
+    </section>
+
+    <footer id="footer-container"></footer>
+    
+    <script src="/js/header.js"></script>
+    <script src="/js/footer.js"></script>
+    <script src="/js/offers.js"></script>
+</body>
+</html>

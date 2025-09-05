@@ -1,0 +1,26 @@
+﻿{
+  "name": "kitarly-travel-website",
+  "version": "1.0.0",
+  "description": "Kitarly - European Travel Experience Website",
+  "main": "index.html",
+  "scripts": {
+    "build-css": "npx tailwindcss -i ./css/tailwind.css -o ./css/output.css --watch",
+    "build": "npx tailwindcss -i ./css/tailwind.css -o ./css/output.css --minify",
+    "serve": "npx live-server --port=8080",
+    "dev": "npm run build-css & npm run serve"
+  },
+  "keywords": [
+    "travel",
+    "europe",
+    "booking",
+    "vacation",
+    "kitarly"
+  ],
+  "author": "Kitarly Team",
+  "license": "MIT",
+  "devDependencies": {
+    "tailwindcss": "^3.4.0",
+    "live-server": "^1.2.2"
+  },
+  "dependencies": {}
+}

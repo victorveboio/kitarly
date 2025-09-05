@@ -1,0 +1,56 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Debug - Kitarly</title>
+</head>
+<body>
+    <h1>Debug Console</h1>
+    <div id="debug"></div>
+    
+    <script>
+        const debug = document.getElementById('debug');
+        const log = (msg) => {
+            debug.innerHTML += `<p>${msg}</p>`;
+            console.log(msg);
+        };
+        
+        log('Starting debug...');
+        
+        // Test if files exist
+        const files = [
+            '/js/data.js',
+            '/js/components.js',
+            '/js/pages.js',
+            '/js/router.js',
+            '/js/header.js',
+            '/js/footer.js',
+            '/js/app.js'
+        ];
+        
+        files.forEach(file => {
+            fetch(file)
+                .then(response => {
+                    if (response.ok) {
+                        log(`✅ ${file} - OK (${response.status})`);
+                    } else {
+                        log(`❌ ${file} - Error (${response.status})`);
+                    }
+                })
+                .catch(error => {
+                    log(`❌ ${file} - Failed: ${error.message}`);
+                });
+        });
+        
+        // Check if objects are defined
+        setTimeout(() => {
+            log('');
+            log('Checking JavaScript objects:');
+            log(`KitarlyData: ${typeof window.KitarlyData !== 'undefined' ? '✅ Defined' : '❌ Undefined'}`);
+            log(`Components: ${typeof window.Components !== 'undefined' ? '✅ Defined' : '❌ Undefined'}`);
+            log(`Pages: ${typeof window.Pages !== 'undefined' ? '✅ Defined' : '❌ Undefined'}`);
+            log(`Router: ${typeof window.router !== 'undefined' ? '✅ Defined' : '❌ Undefined'}`);
+        }, 1000);
+    </script>
+</body>
+</html>

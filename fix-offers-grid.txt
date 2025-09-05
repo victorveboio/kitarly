@@ -1,0 +1,55 @@
+﻿// Fix in pages.js - Update just the offers grid section
+// Find this section in the offers page and replace with:
+
+<!-- Offers Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-6">
+    ${allOffers.map(offer => `
+        <div class="bg-white rounded-lg overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 cursor-pointer">
+            <div class="relative">
+                <img src="${offer.image}" alt="${offer.title}" class="w-full h-48 object-cover">
+                ${offer.discount ? `
+                    <span class="absolute top-3 left-3 bg-kitarly-pink text-white px-3 py-1 rounded-full text-xs font-semibold">
+                        -${offer.discount}%
+                    </span>
+                ` : ''}
+                ${offer.badge ? `
+                    <span class="absolute top-3 left-3 bg-orange-500 text-white px-3 py-1 rounded-full text-xs font-semibold">
+                        ${offer.badge}
+                    </span>
+                ` : ''}
+                <button onclick="toggleWishlist('${offer.id}')" class="absolute top-3 right-3 bg-white/90 backdrop-blur p-2 rounded-full hover:bg-white transition">
+                    <i class="far fa-heart text-kitarly-pink"></i>
+                </button>
+            </div>
+            <div class="p-4">
+                <div class="flex items-start justify-between mb-2">
+                    <h3 class="font-bold text-lg text-gray-900">${offer.title}</h3>
+                    <div class="flex items-center gap-1">
+                        <i class="fas fa-star text-yellow-400 text-sm"></i>
+                        <span class="text-sm font-semibold">${offer.rating}</span>
+                    </div>
+                </div>
+                <p class="text-gray-600 text-sm mb-1">
+                    <i class="fas fa-map-marker-alt text-kitarly-pink mr-1"></i>
+                    ${offer.location}
+                </p>
+                <p class="text-gray-500 text-sm mb-3">
+                    <i class="far fa-calendar-alt text-gray-400 mr-1"></i>
+                    ${offer.duration} • ${offer.type}
+                </p>
+                <div class="flex items-center justify-between pt-3 border-t">
+                    <div>
+                        ${offer.originalPrice ? `
+                            <span class="text-gray-400 line-through text-sm">€${offer.originalPrice}</span>
+                        ` : ''}
+                        <div class="text-2xl font-bold text-kitarly-pink">€${offer.price}</div>
+                        <span class="text-xs text-gray-500">per person</span>
+                    </div>
+                    <button onclick="window.navigateToOffer('${offer.id}')" class="bg-kitarly-pink text-white px-6 py-2 rounded-lg text-sm font-semibold hover:bg-kitarly-hot-pink transition">
+                        View Deal
+                    </button>
+                </div>
+            </div>
+        </div>
+    `).join('')}
+</div>

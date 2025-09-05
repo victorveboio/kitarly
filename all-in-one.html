@@ -1,0 +1,322 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kitarly - Discover Europe, Curated for You</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'kitarly-pink': '#E91E63',
+                        'kitarly-hot-pink': '#FF1493',
+                        'kitarly-orange': '#FF6B35',
+                        'kitarly-coral': '#FF7B54',
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        #app { animation: fadeIn 0.3s ease-in; }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .offer-card { transition: all 0.3s ease; }
+        .offer-card:hover { transform: translateY(-5px); box-shadow: 0 10px 30px rgba(0,0,0,0.15); }
+    </style>
+</head>
+<body class="font-sans">
+    <!-- Header -->
+    <nav class="bg-white shadow-lg sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex items-center gap-8">
+                    <a href="#/" class="font-bold text-2xl text-kitarly-pink">Kitarly</a>
+                    <div class="hidden md:flex gap-6">
+                        <a href="#/" class="text-gray-700 hover:text-kitarly-pink">Home</a>
+                        <a href="#/offers" class="text-gray-700 hover:text-kitarly-pink">Offers</a>
+                        <a href="#/about" class="text-gray-700 hover:text-kitarly-pink">About</a>
+                        <a href="#/contact" class="text-gray-700 hover:text-kitarly-pink">Contact</a>
+                    </div>
+                </div>
+                <div class="flex items-center gap-4">
+                    <button class="text-gray-700 hover:text-kitarly-pink">
+                        <i class="fas fa-search"></i>
+                    </button>
+                    <select class="text-gray-700 bg-transparent outline-none">
+                        <option>EUR €</option>
+                        <option>USD $</option>
+                    </select>
+                    <button class="text-gray-700 hover:text-kitarly-pink">
+                        <i class="fas fa-user"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+    
+    <div class="bg-gradient-to-r from-kitarly-pink to-kitarly-orange text-white text-center py-2 text-sm">
+        <p>🎉 Limited Time: Save up to 40% on Summer Destinations! 
+            <a href="#/offers" class="underline font-semibold">Book Now</a>
+        </p>
+    </div>
+
+    <!-- Main App Container -->
+    <main id="app">
+        <!-- Content will be injected here -->
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white pt-12 pb-8">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
+                <div>
+                    <h3 class="text-2xl font-bold text-kitarly-pink mb-4">Kitarly</h3>
+                    <p class="text-gray-400">Your gateway to unforgettable European adventures.</p>
+                </div>
+                <div>
+                    <h4 class="font-semibold text-lg mb-4">Quick Links</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#/offers" class="hover:text-kitarly-pink">All Offers</a></li>
+                        <li><a href="#/about" class="hover:text-kitarly-pink">About Us</a></li>
+                        <li><a href="#/contact" class="hover:text-kitarly-pink">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold text-lg mb-4">Top Destinations</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#/dest/prague-cz" class="hover:text-kitarly-pink">Prague</a></li>
+                        <li><a href="#/dest/santorini-gr" class="hover:text-kitarly-pink">Santorini</a></li>
+                        <li><a href="#/dest/amsterdam-nl" class="hover:text-kitarly-pink">Amsterdam</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold text-lg mb-4">Newsletter</h4>
+                    <form class="space-y-3">
+                        <input type="email" placeholder="Your email" class="w-full px-4 py-2 bg-gray-800 text-white rounded-lg border border-gray-700 focus:border-kitarly-pink focus:outline-none">
+                        <button type="submit" class="w-full bg-kitarly-pink hover:bg-kitarly-hot-pink text-white py-2 rounded-lg font-semibold">
+                            Subscribe
+                        </button>
+                    </form>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 pt-8 text-center text-gray-400 text-sm">
+                <p>© 2024 Kitarly. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Simplified data
+        const offers = [
+            {
+                id: "rome-city-break",
+                title: "Rome City Break",
+                location: "Rome, Italy",
+                duration: "3 nights",
+                price: 299,
+                originalPrice: 399,
+                rating: 4.5,
+                reviews: 342,
+                image: "https://images.unsplash.com/photo-1552832230-c0197dd311b5?w=400"
+            },
+            {
+                id: "paris-romance",
+                title: "Paris Romance",
+                location: "Paris, France",
+                duration: "4 nights",
+                price: 459,
+                rating: 4.8,
+                reviews: 567,
+                image: "https://images.unsplash.com/photo-1499856871958-5b9627545d1a?w=400"
+            },
+            {
+                id: "santorini-dreams",
+                title: "Santorini Dreams",
+                location: "Santorini, Greece",
+                duration: "5 nights",
+                price: 689,
+                rating: 4.9,
+                reviews: 891,
+                image: "https://images.unsplash.com/photo-1533105079780-92b9be482077?w=400"
+            },
+            {
+                id: "barcelona-vibes",
+                title: "Barcelona Vibes",
+                location: "Barcelona, Spain",
+                duration: "4 nights",
+                price: 349,
+                originalPrice: 499,
+                rating: 4.4,
+                reviews: 445,
+                image: "https://images.unsplash.com/photo-1583422409516-2895a77efded?w=400"
+            }
+        ];
+
+        const destinations = [
+            {
+                slug: "prague-cz",
+                city: "Prague",
+                country: "Czech Republic",
+                image: "https://images.unsplash.com/photo-1549918867-79a88213afc3?w=600"
+            },
+            {
+                slug: "santorini-gr",
+                city: "Santorini",
+                country: "Greece",
+                image: "https://images.unsplash.com/photo-1533105079780-92b9be482077?w=600"
+            },
+            {
+                slug: "amsterdam-nl",
+                city: "Amsterdam",
+                country: "Netherlands",
+                image: "https://images.unsplash.com/photo-1534351590666-13e3e96b5017?w=600"
+            }
+        ];
+
+        // Simple router
+        function navigate(path) {
+            window.location.hash = path;
+        }
+
+        function renderHome() {
+            const app = document.getElementById('app');
+            app.innerHTML = `
+                <!-- Hero Section -->
+                <section class="relative bg-gradient-to-br from-kitarly-pink to-kitarly-coral min-h-[500px] pt-20 pb-12">
+                    <div class="max-w-7xl mx-auto px-4 text-center">
+                        <span class="inline-block bg-white text-kitarly-pink px-4 py-1 rounded-full text-sm font-semibold mb-6">
+                            LATE SUMMER DEALS
+                        </span>
+                        <h1 class="text-white text-4xl md:text-6xl font-bold mb-4">
+                            Holiday reminders everywhere?
+                        </h1>
+                        <p class="text-white text-xl mb-12">
+                            It's never too late till <span class="bg-white/20 px-2 py-1 rounded">5 days</span>
+                        </p>
+                        
+                        <!-- Search Widget -->
+                        <div class="bg-white rounded-2xl p-6 shadow-2xl max-w-4xl mx-auto">
+                            <div class="grid grid-cols-1 md:grid-cols-4 gap-4">
+                                <input type="text" placeholder="Destination" class="border rounded-lg px-3 py-2">
+                                <input type="date" class="border rounded-lg px-3 py-2">
+                                <select class="border rounded-lg px-3 py-2">
+                                    <option>2 Adults</option>
+                                    <option>3 Adults</option>
+                                    <option>4 Adults</option>
+                                </select>
+                                <button class="bg-kitarly-pink hover:bg-kitarly-hot-pink text-white rounded-lg py-2 font-semibold">
+                                    <i class="fas fa-search"></i> Search
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Offers Section -->
+                <section class="py-12 bg-white">
+                    <div class="max-w-7xl mx-auto px-4">
+                        <h2 class="text-2xl md:text-3xl font-bold mb-8">Last Minute Deals</h2>
+                        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                            ${offers.map(offer => `
+                                <div class="bg-white rounded-xl overflow-hidden shadow-lg offer-card">
+                                    <img src="${offer.image}" alt="${offer.title}" class="w-full h-48 object-cover">
+                                    <div class="p-4">
+                                        <h3 class="font-bold text-lg mb-1">${offer.title}</h3>
+                                        <p class="text-gray-600 text-sm mb-2">${offer.duration}</p>
+                                        <div class="flex items-center gap-1 mb-3">
+                                            ${'<i class="fas fa-star text-yellow-400 text-sm"></i>'.repeat(Math.floor(offer.rating))}
+                                            <span class="text-gray-500 text-xs ml-1">(${offer.reviews})</span>
+                                        </div>
+                                        <div class="flex items-center justify-between">
+                                            <div>
+                                                ${offer.originalPrice ? `<span class="text-gray-500 line-through text-sm">€${offer.originalPrice}</span>` : ''}
+                                                <span class="text-2xl font-bold text-kitarly-pink">€${offer.price}</span>
+                                            </div>
+                                            <button onclick="navigate('/offer/${offer.id}')" class="bg-kitarly-pink text-white px-4 py-2 rounded-lg text-sm font-semibold hover:bg-kitarly-hot-pink">
+                                                View
+                                            </button>
+                                        </div>
+                                    </div>
+                                </div>
+                            `).join('')}
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Destinations Section -->
+                <section class="py-12 bg-gray-50">
+                    <div class="max-w-7xl mx-auto px-4">
+                        <h2 class="text-2xl md:text-3xl font-bold mb-8">Hot Holiday Destinations</h2>
+                        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                            ${destinations.map(dest => `
+                                <div onclick="navigate('/dest/${dest.slug}')" class="relative rounded-xl overflow-hidden h-64 cursor-pointer group">
+                                    <img src="${dest.image}" alt="${dest.city}" class="w-full h-full object-cover">
+                                    <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+                                    <div class="absolute bottom-4 left-4 text-white">
+                                        <h3 class="text-xl font-bold">${dest.city}, ${dest.country}</h3>
+                                    </div>
+                                </div>
+                            `).join('')}
+                        </div>
+                    </div>
+                </section>
+            `;
+        }
+
+        function renderOfferDetail(id) {
+            const offer = offers.find(o => o.id === id);
+            const app = document.getElementById('app');
+            
+            if (!offer) {
+                app.innerHTML = '<div class="min-h-screen flex items-center justify-center"><h1 class="text-2xl">Offer not found</h1></div>';
+                return;
+            }
+            
+            app.innerHTML = `
+                <div class="bg-gray-50 min-h-screen py-8">
+                    <div class="max-w-7xl mx-auto px-4">
+                        <h1 class="text-3xl font-bold mb-4">${offer.title}</h1>
+                        <p class="text-gray-600 mb-4">${offer.location} • ${offer.duration}</p>
+                        <img src="${offer.image}" alt="${offer.title}" class="w-full max-w-2xl rounded-xl mb-6">
+                        <div class="bg-white rounded-xl p-6">
+                            <h2 class="text-2xl font-bold mb-4">About this offer</h2>
+                            <p>Experience the best of ${offer.location} with this exclusive package.</p>
+                            <div class="mt-6">
+                                <span class="text-3xl font-bold text-kitarly-pink">€${offer.price}</span>
+                                <span class="text-gray-600"> per person</span>
+                            </div>
+                            <button onclick="alert('Booking functionality would be here!')" class="mt-4 bg-kitarly-pink text-white px-6 py-3 rounded-lg font-semibold hover:bg-kitarly-hot-pink">
+                                Book Now
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            `;
+        }
+
+        // Handle routing
+        function handleRoute() {
+            const hash = window.location.hash.slice(1) || '/';
+            const [path, ...params] = hash.split('/').filter(Boolean);
+            
+            if (!path || path === '') {
+                renderHome();
+            } else if (path === 'offer' && params[0]) {
+                renderOfferDetail(params[0]);
+            } else {
+                renderHome();
+            }
+        }
+
+        // Initialize
+        window.addEventListener('hashchange', handleRoute);
+        window.addEventListener('load', handleRoute);
+    </script>
+</body>
+</html>

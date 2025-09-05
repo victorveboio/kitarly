@@ -1,0 +1,66 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Navigation Test - Kitarly</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="p-8 bg-gray-100">
+    <h1 class="text-2xl font-bold mb-6">Navigation Test</h1>
+    
+    <div class="space-y-4 mb-8">
+        <h2 class="text-lg font-semibold">Test Direct Navigation:</h2>
+        <button onclick="navigateTest('/offer/rome-city-break')" class="bg-blue-500 text-white px-4 py-2 rounded">
+            Go to Rome Offer
+        </button>
+        <button onclick="navigateTest('/offer/paris-romance')" class="bg-blue-500 text-white px-4 py-2 rounded">
+            Go to Paris Offer
+        </button>
+        <button onclick="navigateTest('/dest/prague-cz')" class="bg-green-500 text-white px-4 py-2 rounded">
+            Go to Prague Destination
+        </button>
+    </div>
+
+    <div class="space-y-4">
+        <h2 class="text-lg font-semibold">Current Hash:</h2>
+        <p id="current-hash" class="font-mono bg-white p-2 rounded"></p>
+        
+        <h2 class="text-lg font-semibold">Navigation Log:</h2>
+        <div id="log" class="bg-white p-4 rounded font-mono text-sm"></div>
+    </div>
+
+    <script>
+        // Simple navigation function
+        function navigateTest(path) {
+            console.log('Navigating to:', path);
+            window.location.hash = path;
+            logNavigation(path);
+        }
+        
+        function logNavigation(path) {
+            const log = document.getElementById('log');
+            const time = new Date().toLocaleTimeString();
+            log.innerHTML += `<div>${time}: Navigated to ${path}</div>`;
+        }
+        
+        // Update current hash display
+        function updateHashDisplay() {
+            document.getElementById('current-hash').textContent = window.location.hash || '(no hash)';
+        }
+        
+        // Listen for hash changes
+        window.addEventListener('hashchange', updateHashDisplay);
+        window.addEventListener('load', updateHashDisplay);
+        
+        // Global navigation functions (matching what we use in the app)
+        window.navigateToOffer = function(offerId) {
+            navigateTest('/offer/' + offerId);
+        };
+        
+        window.navigateToDestination = function(slug) {
+            navigateTest('/dest/' + slug);
+        };
+    </script>
+</body>
+</html>

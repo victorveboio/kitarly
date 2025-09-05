@@ -1,0 +1,134 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - Kitarly | European Travel Experiences</title>
+    <meta name="description" content="Learn about Kitarly's mission to create unforgettable European travel experiences. Meet our team and discover our story.">
+    <link rel="stylesheet" href="/css/style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'kitarly-pink': '#E91E63',
+                        'kitarly-hot-pink': '#FF1493',
+                        'kitarly-orange': '#FF6B35',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="font-sans">
+    <header id="header-container"></header>
+    
+    <!-- Hero Section -->
+    <section class="bg-gradient-to-br from-kitarly-pink to-kitarly-orange py-20">
+        <div class="max-w-7xl mx-auto px-4 text-white text-center">
+            <h1 class="text-4xl md:text-5xl font-bold mb-4">About Kitarly</h1>
+            <p class="text-xl">Your Gateway to Unforgettable European Adventures</p>
+        </div>
+    </section>
+
+    <!-- Our Story -->
+    <section class="py-16">
+        <div class="max-w-4xl mx-auto px-4">
+            <h2 class="text-3xl font-bold mb-8 text-center">Our Story</h2>
+            <div class="prose prose-lg mx-auto text-gray-700">
+                <p class="mb-6">
+                    Founded in 2020, Kitarly was born from a simple idea: make European travel accessible, 
+                    memorable, and hassle-free for everyone. We believe that travel should be about 
+                    experiences, not logistics.
+                </p>
+                <p class="mb-6">
+                    Our team of travel enthusiasts, local experts, and technology innovators work 
+                    tirelessly to curate the best travel experiences across Europe. From hidden gems 
+                    in small villages to iconic landmarks in major cities, we've got you covered.
+                </p>
+                <p>
+                    Today, we've helped over 100,000 travelers discover the magic of Europe, and we're 
+                    just getting started. Join us on this journey to explore, discover, and create 
+                    memories that last a lifetime.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Values Section -->
+    <section class="py-16 bg-gray-50">
+        <div class="max-w-6xl mx-auto px-4">
+            <h2 class="text-3xl font-bold mb-12 text-center">Our Values</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="text-center">
+                    <div class="w-20 h-20 bg-kitarly-pink rounded-full flex items-center justify-center mx-auto mb-4">
+                        <span class="text-3xl text-white">🌍</span>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Authentic Experiences</h3>
+                    <p class="text-gray-600">We connect you with genuine local experiences that go beyond typical tourist attractions.</p>
+                </div>
+                <div class="text-center">
+                    <div class="w-20 h-20 bg-kitarly-pink rounded-full flex items-center justify-center mx-auto mb-4">
+                        <span class="text-3xl text-white">💚</span>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Sustainable Travel</h3>
+                    <p class="text-gray-600">We promote eco-conscious travel choices and support local communities.</p>
+                </div>
+                <div class="text-center">
+                    <div class="w-20 h-20 bg-kitarly-pink rounded-full flex items-center justify-center mx-auto mb-4">
+                        <span class="text-3xl text-white">✨</span>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Exceptional Service</h3>
+                    <p class="text-gray-600">24/7 support and personalized assistance throughout your journey.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section class="py-16">
+        <div class="max-w-6xl mx-auto px-4">
+            <h2 class="text-3xl font-bold mb-12 text-center">Meet Our Team</h2>
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-6">
+                <div class="text-center">
+                    <div class="w-32 h-32 bg-gray-300 rounded-full mx-auto mb-4"></div>
+                    <h3 class="font-bold">Sarah Johnson</h3>
+                    <p class="text-gray-600 text-sm">CEO & Founder</p>
+                </div>
+                <div class="text-center">
+                    <div class="w-32 h-32 bg-gray-300 rounded-full mx-auto mb-4"></div>
+                    <h3 class="font-bold">Marco Rossi</h3>
+                    <p class="text-gray-600 text-sm">Head of Operations</p>
+                </div>
+                <div class="text-center">
+                    <div class="w-32 h-32 bg-gray-300 rounded-full mx-auto mb-4"></div>
+                    <h3 class="font-bold">Emma Schmidt</h3>
+                    <p class="text-gray-600 text-sm">Travel Expert</p>
+                </div>
+                <div class="text-center">
+                    <div class="w-32 h-32 bg-gray-300 rounded-full mx-auto mb-4"></div>
+                    <h3 class="font-bold">Alex Chen</h3>
+                    <p class="text-gray-600 text-sm">Customer Success</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-16 bg-gradient-to-br from-kitarly-pink to-kitarly-orange">
+        <div class="max-w-4xl mx-auto px-4 text-center text-white">
+            <h2 class="text-3xl font-bold mb-4">Ready to Start Your Journey?</h2>
+            <p class="text-xl mb-8">Let us help you create memories that last a lifetime</p>
+            <a href="/offers/" class="bg-white text-kitarly-pink px-8 py-3 rounded-full font-semibold inline-block hover:shadow-lg transition">
+                Explore Our Offers
+            </a>
+        </div>
+    </section>
+
+    <footer id="footer-container"></footer>
+    
+    <script src="/js/header.js"></script>
+    <script src="/js/footer.js"></script>
+</body>
+</html>
